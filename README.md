@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-bangalore-resume-template?ref=github)
 
-![IIM Bangalore Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22131-c6d4-739e-a2bd-3da7a37640b6/1796187052296.webp)
+![IIM Bangalore Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22131-c6d4-739e-a2bd-3da7a37640b6/1796187052296.webp)
 
 [Download the sample PDF](iim-bangalore-resume-template.pdf)
 

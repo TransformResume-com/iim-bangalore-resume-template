@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-bangalore-resume-template?ref=github)
 
-![IIM Bangalore Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22131-c6d4-739e-a2bd-3da7a37640b6/1796187052296.webp)
+![IIM Bangalore Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22131-c6d4-739e-a2bd-3da7a37640b6/1798127061139.webp)
 
 [Download the sample PDF](iim-bangalore-resume-template.pdf)
 
@@ -12,6 +12,14 @@ IIM Bangalore Resume Template. A two-page A4 academic-style resume for IIM Banga
 - Education table, academic achievements, work experience
 - Fellowships and internships, publications and paper presentations
 - Conferences, workshops and short courses, language and other details
+
+## Who this is for
+
+Students and graduates of IIM Bangalore writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+IIM Bangalore resume template, IIM Bangalore resume, IIM Bangalore CV, A4 resume template, free resume template, resume PDF download, online resume builder.
 
 ## What is Transform Resume
 
